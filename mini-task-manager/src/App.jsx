@@ -8,7 +8,7 @@ export default function App(){
         <li>Learn Git</li>
         <li>Build project</li>
       </ul>
-      
+      <h1>This is Nav </h1>
     </div>
   )
 }
